@@ -11,20 +11,20 @@
       "hash": "sha512-LRNWkd1DytL7ipAb0fLs/cS/VJqhjFmTol35G76dYB2vDPXeVAqDyk5sVFnGjRecwv45tBg93kmU8sJE9gMSBw=="
     },
     "beta": {
-      "version": "163.0b2",
-      "url": "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b2/linux-x86_64/en-US/firefox-163.0b2.tar.xz",
-      "hash": "sha512-6mV17TPKABLO2KPgVbTDcIQebAdhA6b5/94+PpXiK2YXzBTsl5f4oXuUacv+9fSAzGt+xWeVHwx4ohIT3yHoiw=="
+      "version": "163.0b3",
+      "url": "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b3/linux-x86_64/en-US/firefox-163.0b3.tar.xz",
+      "hash": "sha512-qZbw8AfRr4LJMqK3i3zOagNI49wC7qGZHtfVWU9VOqMEanTIxajC0eSPkPiRkFAoFjQ6tyHAhz3e9qtThrs7CQ=="
     },
     "devedition": {
-      "version": "163.0b2",
-      "url": "https://download.cdn.mozilla.net/pub/devedition/releases/163.0b2/linux-x86_64/en-US/firefox-163.0b2.tar.xz",
-      "hash": "sha512-24lncK5fWt9L98HsrSHUKWTT1KEGXpdP8XL9Q0ioF14U/oGDlEwTMg7ve34i0ECNxh01INHEfCEj7V/d06HGAw=="
+      "version": "163.0b3",
+      "url": "https://download.cdn.mozilla.net/pub/devedition/releases/163.0b3/linux-x86_64/en-US/firefox-163.0b3.tar.xz",
+      "hash": "sha512-SCxtTkr/YB9U6M/Y+tuqaa4kGDx3pTAGMTMRcF9dxhRNas+gBMDswhOQL+uJdGetb/dyqtl9hKQSieZO+0SrSw=="
     },
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-10-21-33-31-mozilla-central/firefox-164.0a1.en-US.linux-x86_64.tar.xz",
-      "hash": "sha512-894Cil/F0kGzsqaLYiz5a+huqgFEq7S1uM4BE+vpZx0YP9JWtjkoR9lOxx5OWuHSkpa1gJbOdYvLeYTtdwzvzw==",
-      "date": "2026-12-10T21:33:31Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-11-21-46-55-mozilla-central/firefox-164.0a1.en-US.linux-x86_64.tar.xz",
+      "hash": "sha512-O4ZKwr7wbhEBUUrDrrxHzHEVoJrI5uK3FpmBm4wd1DkFTMQQnhNgEQuMDqYYnPjIWnb9C13bHSEMXRrU55dfng==",
+      "date": "2026-12-11T21:46:55Z"
     }
   },
   "linux-aarch64": {
@@ -39,20 +39,20 @@
       "hash": "sha512-KmEWwVLcvs7w4iviAl21TKmuzV3bzuTy1+Oq1gjrWY/3eM01Zl5Jq6mIdJiSYq8yhf0ryBi/C9bfwcUFIbkGLw=="
     },
     "beta": {
-      "version": "163.0b2",
-      "url": "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b2/linux-aarch64/en-US/firefox-163.0b2.tar.xz",
-      "hash": "sha512-+ZgcOGToXbOaSpl8z09cEWsz8s9ywupj5t0lt9C/PYG5vWw2r0+3cN4EmkupXwX0gGfkjPLPU6KWPeNYACdT7g=="
+      "version": "163.0b3",
+      "url": "https://download.cdn.mozilla.net/pub/firefox/releases/163.0b3/linux-aarch64/en-US/firefox-163.0b3.tar.xz",
+      "hash": "sha512-G9LkVCee4Kpyh1ShXHCvX596u+AR6Vsc7c00wkiTHNzbltt5UkVxta2WFEhwOH2Ioasux/W3Ob28+aWidFdCqA=="
     },
     "devedition": {
-      "version": "163.0b2",
-      "url": "https://download.cdn.mozilla.net/pub/devedition/releases/163.0b2/linux-aarch64/en-US/firefox-163.0b2.tar.xz",
-      "hash": "sha512-d3BkcC+7hvjQXvfZvJrqFgYMU9GNbKZ3dK18Xn6RDWQfzc8/y245K5sY5hB4tru3o4XBkcwmZ5btjghd9ha+CA=="
+      "version": "163.0b3",
+      "url": "https://download.cdn.mozilla.net/pub/devedition/releases/163.0b3/linux-aarch64/en-US/firefox-163.0b3.tar.xz",
+      "hash": "sha512-hqWh9OOxkbupPWyWgYc0T1ZTKiqMBeovScAgyXycKCJU/WpfC3RfErlFQDffbutLkJkZTQN5TCJPFH5kpcFuOw=="
     },
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-10-21-33-31-mozilla-central/firefox-164.0a1.en-US.linux-aarch64.tar.xz",
-      "hash": "sha512-crZ9zyLXLHi2HHDf8PW9uVVTtfTUN21AsDG+ESt1Bx+ZK6UHFAKjc81yM2vjL3dyQ4Kihn76tMIyUQ+togDliw==",
-      "date": "2026-12-10T21:33:31Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-11-21-46-55-mozilla-central/firefox-164.0a1.en-US.linux-aarch64.tar.xz",
+      "hash": "sha512-Hnb6KZ+nxL/VcrfP3vhBNG6M5BX3Ac+LK9+RAWVcv+kpjdAit+WGyV49GIk0P9ZeJ9WFPp86UbN05V+UHdmxPQ==",
+      "date": "2026-12-11T21:46:55Z"
     }
   }
 }
