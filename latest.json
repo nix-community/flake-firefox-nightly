@@ -22,9 +22,9 @@
     },
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-16-21-47-02-mozilla-central/firefox-164.0a1.en-US.linux-x86_64.tar.xz",
-      "hash": "sha512-LcIdeWI2Y3HcGMV/RVWyrqDEFYPYDR7Rd6ZwyTJZMW52YgpwNB4Wv3Vyd8mM9aROWWJEp5Dg9z8vYtAkA416/A==",
-      "date": "2026-12-16T21:47:02Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-17-09-45-30-mozilla-central/firefox-164.0a1.en-US.linux-x86_64.tar.xz",
+      "hash": "sha512-dkjo0iSQSY/lu4687e3+gaOwRqLQTX5S5PEEZvu9s0Vwckt/bUcPFcaKm1BMBsXCag/FiDQjwM0A2xDB5I3Jcg==",
+      "date": "2026-12-17T09:45:30Z"
     }
   },
   "linux-aarch64": {
@@ -50,9 +50,9 @@
     },
     "nightly": {
       "version": "164.0a1",
-      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-16-21-47-02-mozilla-central/firefox-164.0a1.en-US.linux-aarch64.tar.xz",
-      "hash": "sha512-RnrBq8TPornF/ZNnxrHT2KIeWcs+Olum3EBcb/jTlUl3offFL/+mlzcvmb4GhY6p4CrBbwaGbUNTfMuY2Uu4Ig==",
-      "date": "2026-12-16T21:47:02Z"
+      "url": "https://archive.mozilla.org/pub/firefox/nightly/2026/12/2026-12-17-09-45-30-mozilla-central/firefox-164.0a1.en-US.linux-aarch64.tar.xz",
+      "hash": "sha512-Kb1+Q16BQ+1vBRESqvWbTktgTvUz0DIAwhgX6seErbY/bRvLXVm3Nd9A+y3m0j/hgum2J0Z3Syus2qVmZ/QzSg==",
+      "date": "2026-12-17T09:45:30Z"
     }
   }
 }
