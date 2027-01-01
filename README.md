@@ -1,6 +1,6 @@
 # flake-firefox-nightly
 
-[![Update](https://github.com/colemickens/flake-firefox-nightly/actions/workflows/update.yaml/badge.svg)](https://github.com/colemickens/flake-firefox-nightly/actions/workflows/update.yaml)
+[![Update](https://github.com/nix-community/flake-firefox-nightly/actions/workflows/update.yaml/badge.svg)](https://github.com/nix-community/flake-firefox-nightly/actions/workflows/update.yaml)
 
 ## overview
 
